@@ -28,7 +28,7 @@ The October 28 full-suite ZIP below contains Aligner 1.1.1; install this newer A
 | rExpression | 1.1.1 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/rExpression-v1.1.1) |
 | RLauncher | 1.1.1 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/RLauncher-v1.1.1) |
 | RLayer | 1.2.0 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/RLayer-v1.2.0) |
-| rTime | 1.1.1 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/rTime-v1.1.1) |
+| rTime | 1.1.2 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/rTime-v1.1.2) |
 
 ## Installation
 

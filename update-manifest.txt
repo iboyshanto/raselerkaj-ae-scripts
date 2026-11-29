@@ -5,4 +5,4 @@ RKTYPE|1.2.1|RKTYPE-v1.2.1
 rExpression|1.1.1|rExpression-v1.1.1
 RLauncher|1.1.1|RLauncher-v1.1.1
 RLayer|1.2.0|RLayer-v1.2.0
-rTime|1.1.1|rTime-v1.1.1
+rTime|1.1.2|rTime-v1.1.2
