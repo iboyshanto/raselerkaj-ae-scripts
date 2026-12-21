@@ -23,7 +23,7 @@ The October 28 full-suite ZIP below contains Aligner 1.1.1; install this newer A
 | --- | --- | --- |
 | Aligner | 1.1.2 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/Aligner-v1.1.2) |
 | RKBAR | 2.2.0 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/RKBAR-v2.2.0) |
-| RKREATE | 1.1.2 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/RKREATE-v1.1.2) |
+| RKREATE | 1.1.3 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/RKREATE-v1.1.3) |
 | RKTYPE | 1.2.1 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/RKTYPE-v1.2.1) |
 | rExpression | 1.1.1 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/rExpression-v1.1.1) |
 | RLauncher | 1.1.1 | [Download](https://github.com/iboyshanto/raselerkaj-ae-scripts/releases/tag/RLauncher-v1.1.1) |
